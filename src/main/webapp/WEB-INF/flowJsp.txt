@@ -1,0 +1,7 @@
+
+
+index.html               :オープニング画面名前を入力させるビュー
+start.jsp                  :Girlの好みselect画面のビュー
+thisGirl.jsp              :このGirlで良いかの確認ビュー
+story.jsp                 :ストーリーを表示し選択肢を選ばせるビュー
+ending.jsp              :最終的なエンディングのビュー

@@ -1,0 +1,37 @@
+        .image-Continer{
+            text-align: center;
+            padding-top:  5%;
+            position: relative;
+        }
+        .image-Continer img{
+        	width: 300px;
+            height: auto;
+        }
+        .text{
+            position: absolute;
+            top: 90%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+        form{
+            position: relative;
+            text-align: center;
+        }
+        input{
+            display: inline-block;
+            height: 50px;
+            width: 10rem;
+        }
+        body{
+          text-align: center;
+          background-image: url("Background_img/school_in_1.jpg");
+          background-position: 0% 0%;
+          background-size: 120% auto;
+		}
+        
+        .talk{
+			background-color: #ffffff;
+		}
